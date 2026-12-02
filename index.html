@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Nusantara Molase Utama | Produsen & Pemasok Tetes Tebu Industri</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        cane: {
+                            50: '#f3f7f4',
+                            100: '#e1ebe4',
+                            600: '#2d6a4f',
+                            700: '#1b4332',
+                            800: '#143326',
+                            900: '#0d2219',
+                        },
+                        caramel: {
+                            50: '#fdf8f3',
+                            100: '#f9edd9',
+                            400: '#e09f3e',
+                            500: '#c87d28',
+                            600: '#a35d1b',
+                            700: '#7f4414',
+                            800: '#5c2f0e',
+                            900: '#3d1e08',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans antialiased selection:bg-caramel-500 selection:text-white">
+
+    <!-- ==================== 1. NAVBAR RESPONSIF ==================== -->
+    <header id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Perusahaan -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div
+                        class="w-11 h-11 rounded-xl bg-gradient-to-br from-cane-700 to-cane-900 flex items-center justify-center text-caramel-400 shadow-md group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a4 4 0 0 0 4-4" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span
+                            class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-cane-900 block leading-none">NUSANTARA
+                            MOLASE</span>
+                        <span class="text-[11px] font-semibold tracking-widest text-caramel-600 uppercase mt-1 block">PT
+                            Nusantara Molase Utama</span>
+                    </div>
+                </a>
+
+                <!-- Menu Navigasi Desktop -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-stone-600">
+                    <a href="#beranda" class="hover:text-cane-700 transition-colors">Beranda</a>
+                    <a href="#tentang" class="hover:text-cane-700 transition-colors">Tentang Kami</a>
+                    <a href="#produk" class="hover:text-cane-700 transition-colors">Produk & Spesifikasi</a>
+                    <a href="#aplikasi" class="hover:text-cane-700 transition-colors">Aplikasi Industri</a>
+                    <a href="#logistik" class="hover:text-cane-700 transition-colors">Kualitas & Pengiriman</a>
+                    <a href="#kontak" class="hover:text-cane-700 transition-colors">Kontak</a>
+                </nav>
+
+                <!-- Tombol CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#rfq"
+                        class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-caramel-600 to-caramel-500 hover:from-caramel-700 hover:to-caramel-600 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all">
+                        <span>Minta Penawaran</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+
+                    <!-- Hamburger Button Mobile -->
+                    <button id="mobile-menu-btn" type="button" aria-label="Buka Menu"
+                        class="lg:hidden p-2.5 rounded-xl text-cane-800 hover:bg-stone-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-b border-stone-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#beranda"
+                class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-cane-50 hover:text-cane-700">Beranda</a>
+            <a href="#tentang"
+                class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-cane-50 hover:text-cane-700">Tentang
+                Kami</a>
+            <a href="#produk"
+                class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-cane-50 hover:text-cane-700">Produk
+                & Spesifikasi</a>
+            <a href="#aplikasi"
+                class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-cane-50 hover:text-cane-700">Aplikasi
+                Industri</a>
+            <a href="#logistik"
+                class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-cane-50 hover:text-cane-700">Kualitas
+                & Pengiriman</a>
+            <a href="#kontak"
+                class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-cane-50 hover:text-cane-700">Kontak</a>
+            <div class="pt-2">
+                <a href="#rfq"
+                    class="mobile-link flex items-center justify-center gap-2 w-full bg-caramel-600 text-white font-semibold py-3.5 rounded-xl shadow">
+                    <span>Minta Penawaran Harga</span>
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="beranda" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-cane-900 text-white">
+        <!-- Dekorasi Background Abstrak Emas & Hijau Tebu -->
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?auto=format&fit=crop&w=1920&q=80"
+                onerror="this.style.display='none'" alt="Perkebunan Tebu Industri"
+                class="w-full h-full object-cover object-center">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-cane-900 via-cane-900/95 to-cane-800/80"></div>
+        <div
+            class="absolute -bottom-24 -right-24 w-96 h-96 bg-caramel-500/20 rounded-full blur-3xl pointer-events-none">
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Konten Kiri -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div
+                        class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-cane-800/90 border border-cane-600/60 text-caramel-400 text-xs sm:text-sm font-semibold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-caramel-400 animate-pulse"></span>
+                        PEMASOK UTAMA TETES TEBU B2B & EKSPOR INDONESIA
+                    </div>
+
+                    <h1
+                        class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15]">
+                        Pasokan <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-caramel-400 to-amber-200">Molase
+                            Murni</span> Berkualitas Tinggi untuk Skala Industri
+                    </h1>
+
+                    <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        PT Nusantara Molase Utama menjamin kontinuitas pasokan tetes tebu (<em>cane molasses</em>)
+                        dengan kadar Brix 78%–85% langsung dari jaringan pabrik gula terintegrasi di Pulau Jawa dan
+                        Sumatera untuk industri pakan, fermentasi, dan bioenergi.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#produk"
+                            class="inline-flex items-center justify-center gap-2.5 bg-caramel-500 hover:bg-caramel-600 text-white font-semibold px-7 py-4 rounded-xl shadow-lg shadow-caramel-900/40 transition-all text-center">
+                            <i class="fa-solid fa-flask"></i>
+                            <span>Lihat Spesifikasi</span>
+                        </a>
+                        <a href="#rfq"
+                            class="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-7 py-4 rounded-xl backdrop-blur-sm transition-all text-center">
+                            <i class="fa-solid fa-headset"></i>
+                            <span>Hubungi Kami</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 sm:gap-8 pt-8 border-t border-cane-700/80">
+                        <div>
+                            <p class="font-display text-2xl sm:text-3xl font-extrabold text-caramel-400">250.000+</p>
+                            <p class="text-xs sm:text-sm text-stone-300 mt-1">Ton Kapasitas / Tahun</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl sm:text-3xl font-extrabold text-caramel-400">18+</p>
+                            <p class="text-xs sm:text-sm text-stone-300 mt-1">Mitra Pabrik Gula</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl sm:text-3xl font-extrabold text-caramel-400">85%</p>
+                            <p class="text-xs sm:text-sm text-stone-300 mt-1">Kadar Brix Maksimal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kartu Visual Kanan -->
+                <div class="lg:col-span-5">
+                    <div
+                        class="relative bg-gradient-to-b from-cane-800 to-cane-900 border border-cane-700/80 p-6 sm:p-8 rounded-3xl shadow-2xl">
+                        <div class="flex items-center justify-between pb-5 border-b border-cane-700">
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-caramel-400 font-bold">Laporan Mutu
+                                    Batch Terkini</span>
+                                <h3 class="font-display font-bold text-lg text-white mt-0.5">Certificate of Analysis
+                                    (CoA)</h3>
+                            </div>
+                            <span
+                                class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold border border-emerald-500/30">
+                                <i class="fa-solid fa-circle-check mr-1"></i> Terverifikasi Lab
+                            </span>
+                        </div>
+
+                        <div class="space-y-4 my-6">
+                            <div
+                                class="bg-cane-900/80 p-4 rounded-2xl border border-cane-700/50 flex justify-between items-center">
+                                <div>
+                                    <p class="text-xs text-stone-400">Kadar Brix (Refractometer)</p>
+                                    <p class="font-semibold text-white">82.4° Bx</p>
+                                </div>
+                                <span
+                                    class="text-xs font-medium px-2.5 py-1 rounded-lg bg-caramel-500/20 text-caramel-300">Standar:
+                                    78–85%</span>
+                            </div>
+                            <div
+                                class="bg-cane-900/80 p-4 rounded-2xl border border-cane-700/50 flex justify-between items-center">
+                                <div>
+                                    <p class="text-xs text-stone-400">Total Sugar as Invert (TSAI)</p>
+                                    <p class="font-semibold text-white">52.8%</p>
+                                </div>
+                                <span
+                                    class="text-xs font-medium px-2.5 py-1 rounded-lg bg-caramel-500/20 text-caramel-300">Standar:
+                                    48–55%</span>
+                            </div>
+                            <div
+                                class="bg-cane-900/80 p-4 rounded-2xl border border-cane-700/50 flex justify-between items-center">
+                                <div>
+                                    <p class="text-xs text-stone-400">Tingkat Keasaman (pH)</p>
+                                    <p class="font-semibold text-white">5.4 pH</p>
+                                </div>
+                                <span
+                                    class="text-xs font-medium px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300">Optimal</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between text-xs text-stone-400 pt-2">
+                            <span><i class="fa-solid fa-shield-halved text-caramel-400 mr-1.5"></i>Bebas Kontaminan &
+                                Pengenceran</span>
+                            <a href="#produk" class="text-caramel-400 hover:underline font-semibold">Detail Grade
+                                &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. TENTANG KAMI ==================== -->
+    <section id="tentang" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Grid Visual Kiri -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <div class="rounded-2xl overflow-hidden shadow-md h-56 bg-cane-800 relative">
+                            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80"
+                                onerror="this.src='https://placehold.co/600x400/1b4332/e09f3e?text=Tangki+Penyimpanan+Molase'"
+                                alt="Fasilitas Tangki Penyimpanan" class="w-full h-full object-cover">
+                            <div
+                                class="absolute bottom-3 left-3 bg-cane-900/85 backdrop-blur-sm text-white text-xs px-3 py-1.5 rounded-lg">
+                                Terminal Tangki Surabaya & Lampung
+                            </div>
+                        </div>
+                        <div class="bg-caramel-50 border border-caramel-200 p-6 rounded-2xl">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-caramel-600 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-warehouse"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-cane-900 text-lg">Kapasitas Timbun 65.000 Ton</h4>
+                            <p class="text-sm text-stone-600 mt-1">Menjamin stabilitas harga dan ketersediaan stok
+                                sepanjang tahun, termasuk di luar musim giling tebu.</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-6">
+                        <div class="bg-cane-800 text-white p-6 rounded-2xl shadow-lg">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-caramel-500 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-lg">Kemitraan Jawa & Sumatera</h4>
+                            <p class="text-sm text-stone-300 mt-1">Kontrak pasokan eksklusif dengan 18 pabrik gula utama
+                                di Jawa Timur, Jawa Tengah, dan Lampung.</p>
+                        </div>
+                        <div class="rounded-2xl overflow-hidden shadow-md h-56 bg-caramel-800 relative">
+                            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80"
+                                onerror="this.src='https://placehold.co/600x400/5c2f0e/fdf8f3?text=Laboratorium+QC+Molase'"
+                                alt="Kontrol Kualitas Laboratorium" class="w-full h-full object-cover">
+                            <div
+                                class="absolute bottom-3 left-3 bg-caramel-900/85 backdrop-blur-sm text-white text-xs px-3 py-1.5 rounded-lg">
+                                Uji Lab ISO/IEC 17025
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deskripsi Kanan -->
+                <div class="space-y-6">
+                    <span class="text-caramel-600 font-bold text-sm uppercase tracking-wider">Tentang PT Nusantara
+                        Molase Utama</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cane-900 leading-tight">
+                        Mitra Strategis Rantai Pasok Tetes Tebu Terpercaya di Indonesia
+                    </h2>
+                    <p class="text-stone-600 leading-relaxed">
+                        Didirikan untuk menjembatani hasil samping industri gula nasional dengan kebutuhan bahan baku
+                        industri hilir, <strong>PT Nusantara Molase Utama</strong> mengelola pengumpulan, penyimpanan,
+                        kontrol mutu, hingga distribusi molase dalam skala besar.
+                    </p>
+                    <p class="text-stone-600 leading-relaxed">
+                        Setiap pengiriman melalui proses inspeksi laboratorium ketat untuk memastikan kemurnian tetes
+                        tebu tanpa campuran air maupun bahan pengisi, sehingga efisiensi proses fermentasi dan formulasi
+                        pabrik Anda tetap terjaga optimal.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-cane-100 text-cane-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-cane-900 text-sm">Pasokan Terjamin 12 Bulan</h5>
+                                <p class="text-xs text-stone-500 mt-0.5">Sistem manajemen tangki penyangga lintas musim
+                                    giling.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-cane-100 text-cane-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-cane-900 text-sm">Standar Mutu Tersertifikasi</h5>
+                                <p class="text-xs text-stone-500 mt-0.5">ISO 9001:2015, HACCP, Halal MUI, & CoA tiap
+                                    batch.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. PRODUK, SPESIFIKASI & KALKULATOR ==================== -->
+    <section id="produk" class="py-20 lg:py-28 bg-stone-100 border-y border-stone-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-caramel-600 font-bold text-sm uppercase tracking-wider">Katalog Produk & Parameter
+                    Teknis</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cane-900 mt-2">
+                    Grade Molase Sesuai Kebutuhan Industri
+                </h2>
+                <p class="text-stone-600 mt-3">
+                    Pilih spesifikasi molase murni kami berdasarkan parameter Brix, Total Sugar as Invert (TSAI), dan
+                    tingkat viskositas yang dibutuhkan lini produksi Anda.
+                </p>
+            </div>
+
+            <!-- Kartu Interaktif 3 Grade Produk -->
+            <div class="grid md:grid-cols-3 gap-8 mb-14">
+                <!-- Grade 1 -->
+                <div
+                    class="bg-white rounded-3xl p-7 shadow-sm border-2 border-caramel-500 relative flex flex-col justify-between transition-transform hover:-translate-y-1">
+                    <div
+                        class="absolute -top-3.5 right-6 bg-caramel-600 text-white text-xs font-bold px-3.5 py-1 rounded-full shadow">
+                        PALING DIMINATI
+                    </div>
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-caramel-100 text-caramel-700 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-extrabold text-cane-900">Cane Molasses Grade A</h3>
+                        <p class="text-xs font-medium text-caramel-600 mt-1">Food & Fermentation Grade</p>
+                        <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                            Tetes tebu murni kualitas premium dengan kadar gula reduksi tinggi dan residu sulfat
+                            minimal, ideal untuk industri pangan, MSG, asam sitrat, dan ragi.
+                        </p>
+
+                        <div class="mt-6 space-y-2.5 border-t border-stone-100 pt-5 text-sm">
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Kadar Brix</span>
+                                <span class="font-bold text-cane-900">82% – 85%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Total Sugar (TSAI)</span>
+                                <span class="font-bold text-cane-900">52% – 55%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Kelembapan (Moisture)</span>
+                                <span class="font-semibold text-stone-800">Maks. 18%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Tingkat pH</span>
+                                <span class="font-semibold text-stone-800">5.2 – 5.8</span>
+                            </div>
+                            <div class="flex justify-between py-1.5">
+                                <span class="text-stone-500">Viskositas (25°C)</span>
+                                <span class="font-semibold text-stone-800">4.500 – 6.500 cP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="selectGradeForRFQ('Cane Molasses Grade A')"
+                        class="mt-7 w-full py-3 px-4 rounded-xl bg-cane-800 hover:bg-cane-900 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Pesan Grade A</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Grade 2 -->
+                <div
+                    class="bg-white rounded-3xl p-7 shadow-sm border border-stone-200 flex flex-col justify-between transition-transform hover:-translate-y-1">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-cane-100 text-cane-700 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-wheat-awn"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-extrabold text-cane-900">Feed Grade Molasses</h3>
+                        <p class="text-xs font-medium text-cane-600 mt-1">Animal Nutrition & Pellet Binder</p>
+                        <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                            Diformulasikan untuk pabrik pakan ternak (feedmill) dan peternakan terpadu sebagai sumber
+                            energi cepat serap, penambah palatabilitas, dan perekat pelet.
+                        </p>
+
+                        <div class="mt-6 space-y-2.5 border-t border-stone-100 pt-5 text-sm">
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Kadar Brix</span>
+                                <span class="font-bold text-cane-900">79% – 82%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Total Sugar (TSAI)</span>
+                                <span class="font-bold text-cane-900">48% – 52%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Kelembapan (Moisture)</span>
+                                <span class="font-semibold text-stone-800">Maks. 21%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Tingkat pH</span>
+                                <span class="font-semibold text-stone-800">5.0 – 5.6</span>
+                            </div>
+                            <div class="flex justify-between py-1.5">
+                                <span class="text-stone-500">Viskositas (25°C)</span>
+                                <span class="font-semibold text-stone-800">3.500 – 5.000 cP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="selectGradeForRFQ('Feed Grade Molasses')"
+                        class="mt-7 w-full py-3 px-4 rounded-xl bg-stone-100 hover:bg-cane-800 text-cane-900 hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Pesan Feed Grade</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Grade 3 -->
+                <div
+                    class="bg-white rounded-3xl p-7 shadow-sm border border-stone-200 flex flex-col justify-between transition-transform hover:-translate-y-1">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-industry"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-extrabold text-cane-900">Industrial Grade Molasses</h3>
+                        <p class="text-xs font-medium text-amber-700 mt-1">Bioethanol, Fertilizer & Construction</p>
+                        <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                            Solusi ekonomis bervolume besar untuk penyulingan bioetanol, pembuatan pupuk organik cair,
+                            media kultur mikroba, hingga aditif campuran semen.
+                        </p>
+
+                        <div class="mt-6 space-y-2.5 border-t border-stone-100 pt-5 text-sm">
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Kadar Brix</span>
+                                <span class="font-bold text-cane-900">78% – 80%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Total Sugar (TSAI)</span>
+                                <span class="font-bold text-cane-900">48% – 50%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Kelembapan (Moisture)</span>
+                                <span class="font-semibold text-stone-800">Maks. 22%</span>
+                            </div>
+                            <div class="flex justify-between py-1.5 border-b border-stone-100">
+                                <span class="text-stone-500">Tingkat pH</span>
+                                <span class="font-semibold text-stone-800">4.8 – 5.5</span>
+                            </div>
+                            <div class="flex justify-between py-1.5">
+                                <span class="text-stone-500">Viskositas (25°C)</span>
+                                <span class="font-semibold text-stone-800">3.000 – 4.500 cP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="selectGradeForRFQ('Industrial Grade Molasses')"
+                        class="mt-7 w-full py-3 px-4 rounded-xl bg-stone-100 hover:bg-cane-800 text-cane-900 hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Pesan Industrial Grade</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- KALKULATOR ESTIMASI KEBUTUHAN & LOGISTIK TONASE -->
+            <div
+                class="bg-gradient-to-br from-cane-900 to-cane-800 rounded-3xl p-6 sm:p-10 text-white shadow-xl border border-cane-700">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 space-y-3">
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-caramel-500/20 text-caramel-300 text-xs font-bold">
+                            <i class="fa-solid fa-calculator"></i> ALAT BANTU PERENCANAAN
+                        </div>
+                        <h3 class="font-display text-2xl sm:text-3xl font-extrabold">
+                            Kalkulator Estimasi Tonase & Armada
+                        </h3>
+                        <p class="text-sm text-stone-300 leading-relaxed">
+                            Hitung estimasi total tonase pesanan, konversi volume tangki (berat jenis rata-rata 1,40
+                            kg/liter), serta rekomendasi armada pengiriman untuk pabrik Anda.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-7 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+                        <div class="grid sm:grid-cols-2 gap-5 mb-6">
+                            <div>
+                                <label for="calc-grade"
+                                    class="block text-xs font-semibold text-caramel-300 uppercase tracking-wider mb-2">Pilih
+                                    Grade Molase</label>
+                                <select id="calc-grade"
+                                    class="w-full bg-cane-900/90 border border-cane-600 text-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-caramel-400">
+                                    <option value="grade-a" data-tsai="0.535" data-price="3650000">Cane Molasses Grade A
+                                        (TSAI ~53.5%)</option>
+                                    <option value="feed" data-tsai="0.50" data-price="3350000">Feed Grade Molasses (TSAI
+                                        ~50%)</option>
+                                    <option value="industrial" data-tsai="0.485" data-price="3150000">Industrial Grade
+                                        Molasses (TSAI ~48.5%)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="calc-tonnage"
+                                    class="block text-xs font-semibold text-caramel-300 uppercase tracking-wider mb-2">Kebutuhan
+                                    Volume (Metrik Ton)</label>
+                                <input type="number" id="calc-tonnage" min="1" max="50000" value="30"
+                                    class="w-full bg-cane-900/90 border border-cane-600 text-white rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-caramel-400">
+                            </div>
+                        </div>
+
+                        <!-- Hasil Kalkulasi -->
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-white/15">
+                            <div class="bg-cane-900/60 p-3.5 rounded-xl">
+                                <p class="text-[11px] text-stone-400">Setara Volume Cair</p>
+                                <p id="res-liters" class="font-display font-bold text-lg text-white mt-0.5">21.429 Liter
+                                </p>
+                            </div>
+                            <div class="bg-cane-900/60 p-3.5 rounded-xl">
+                                <p class="text-[11px] text-stone-400">Kandungan Gula Murni</p>
+                                <p id="res-sugar" class="font-display font-bold text-lg text-caramel-400 mt-0.5">16,05
+                                    Ton</p>
+                            </div>
+                            <div class="col-span-2 sm:col-span-1 bg-cane-900/60 p-3.5 rounded-xl">
+                                <p class="text-[11px] text-stone-400">Rekomendasi Armada</p>
+                                <p id="res-fleet" class="font-display font-bold text-sm text-emerald-300 mt-1">1x Truk
+                                    Tangki Tronton (30T)</p>
+                            </div>
+                        </div>
+
+                        <div
+                            class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-3 text-xs text-stone-300">
+                            <span>*Estimasi indikatif FOB Pabrik: <strong id="res-est-price" class="text-white">Rp
+                                    109.500.000</strong> (harga kontrak menyesuaikan volume)</span>
+                            <button type="button" onclick="applyCalcToRFQ()"
+                                class="inline-flex items-center justify-center gap-1.5 bg-caramel-500 hover:bg-caramel-600 text-white font-semibold px-4 py-2 rounded-lg transition-colors shrink-0">
+                                <span>Gunakan di Form Penawaran</span>
+                                <i class="fa-solid fa-arrow-down"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. APLIKASI INDUSTRI ==================== -->
+    <section id="aplikasi" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div class="max-w-2xl">
+                    <span class="text-caramel-600 font-bold text-sm uppercase tracking-wider">Sektor Pengguna</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cane-900 mt-2">
+                        Solusi Bahan Baku Lintas Sektor Industri
+                    </h2>
+                </div>
+                <p class="text-stone-600 text-sm max-w-md">
+                    Produk tetes tebu kami telah dipercaya puluhan manufaktur nasional maupun pembeli luar negeri di
+                    berbagai sektor strategis.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Sektor 1 -->
+                <div
+                    class="group bg-stone-50 hover:bg-cane-900 rounded-3xl p-7 border border-stone-200 hover:border-cane-800 transition-all duration-300">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-caramel-100 group-hover:bg-caramel-500 text-caramel-700 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-cow"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-cane-900 group-hover:text-white transition-colors">
+                        Pakan Ternak (Feedmill)</h3>
+                    <p class="text-sm text-stone-600 group-hover:text-stone-300 mt-3 leading-relaxed transition-colors">
+                        Meningkatkan nafsu makan ternak ruminansia & unggas, mengurangi debu pakan, serta berfungsi
+                        sebagai perekat alami dalam pencetakan pelet pakan.
+                    </p>
+                </div>
+
+                <!-- Sektor 2 -->
+                <div
+                    class="group bg-stone-50 hover:bg-cane-900 rounded-3xl p-7 border border-stone-200 hover:border-cane-800 transition-all duration-300">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-cane-100 group-hover:bg-caramel-500 text-cane-700 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-gas-pump"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-cane-900 group-hover:text-white transition-colors">
+                        Bioetanol & Energi Terbarukan</h3>
+                    <p class="text-sm text-stone-600 group-hover:text-stone-300 mt-3 leading-relaxed transition-colors">
+                        Substrat utama fermentasi alkohol industri, spiritus, dan bahan bakar nabati (bioetanol) dengan
+                        rendemen konversi gula yang tinggi dan stabil.
+                    </p>
+                </div>
+
+                <!-- Sektor 3 -->
+                <div
+                    class="group bg-stone-50 hover:bg-cane-900 rounded-3xl p-7 border border-stone-200 hover:border-cane-800 transition-all duration-300">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-amber-100 group-hover:bg-caramel-500 text-amber-800 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-vial-virus"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-cane-900 group-hover:text-white transition-colors">
+                        Fermentasi, MSG & Asam Sitrat</h3>
+                    <p class="text-sm text-stone-600 group-hover:text-stone-300 mt-3 leading-relaxed transition-colors">
+                        Sumber karbon bernutrisi tinggi untuk biakan mikroorganisme dalam produksi penyedap rasa (MSG),
+                        asam sitrat, ragi roti, hingga enzim industri.
+                    </p>
+                </div>
+
+                <!-- Sektor 4 -->
+                <div
+                    class="group bg-stone-50 hover:bg-cane-900 rounded-3xl p-7 border border-stone-200 hover:border-cane-800 transition-all duration-300">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-emerald-100 group-hover:bg-caramel-500 text-emerald-800 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-cane-900 group-hover:text-white transition-colors">
+                        Pupuk Organik & Pertanian</h3>
+                    <p class="text-sm text-stone-600 group-hover:text-stone-300 mt-3 leading-relaxed transition-colors">
+                        Media aktivasi mikroba tanah (EM4/dekomposer), pembuatan pupuk hayati cair, dan pembenah
+                        kesuburan tanah perkebunan kelapa sawit maupun hortikultura.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. KUALITAS, LOGISTIK & PENGIRIMAN ==================== -->
+    <section id="logistik" class="py-20 lg:py-28 bg-caramel-50/70 border-t border-caramel-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-caramel-600 font-bold text-sm uppercase tracking-wider">Rantai Pasok &
+                    Distribusi</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cane-900 mt-2">
+                    Sistem Logistik Terintegrasi Darat & Laut
+                </h2>
+                <p class="text-stone-600 mt-3">
+                    Dilengkapi armada khusus dan opsi kemasan fleksibel untuk pengiriman tepat waktu ke seluruh kawasan
+                    industri di Indonesia maupun pelabuhan ekspor.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Armada 1 -->
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-caramel-200/70">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-cane-800 text-caramel-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-truck-droplet"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-cane-900 text-lg">Truk Tangki Food-Grade</h4>
+                    <p class="text-xs font-semibold text-caramel-600 mt-0.5">Kapasitas 16 – 32 Ton / Unit</p>
+                    <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                        Armada tangki <em>stainless steel</em> & <em>mild steel</em> terkalibrasi dengan segel pengaman
+                        ganda dan pompa bongkar bertekanan tinggi.
+                    </p>
+                </div>
+
+                <!-- Armada 2 -->
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-caramel-200/70">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-cane-800 text-caramel-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-box-archive"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-cane-900 text-lg">Flexibag Kontainer 20ft</h4>
+                    <p class="text-xs font-semibold text-caramel-600 mt-0.5">Kapasitas 22 – 24 Ton / Kontainer</p>
+                    <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                        Solusi higienis sekali pakai dalam kontainer standar 20 kaki, sangat efisien untuk pengiriman
+                        antar pulau (Kalimantan, Sulawesi) dan ekspor.
+                    </p>
+                </div>
+
+                <!-- Armada 3 -->
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-caramel-200/70">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-cane-800 text-caramel-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-drum-steelpan"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-cane-900 text-lg">Kemasan Drum & IBC Tank</h4>
+                    <p class="text-xs font-semibold text-caramel-600 mt-0.5">Drum 280 Kg & IBC 1.400 Kg</p>
+                    <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                        Memudahkan penanganan dan penyimpanan bagi industri menengah atau pabrik yang belum memiliki
+                        tangki timbun curah permanen.
+                    </p>
+                </div>
+
+                <!-- Armada 4 -->
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-caramel-200/70">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-cane-800 text-caramel-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-ship"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-cane-900 text-lg">Kapal Curah (Bulk Vessel)</h4>
+                    <p class="text-xs font-semibold text-caramel-600 mt-0.5">Kapasitas 3.000 – 10.000 Ton</p>
+                    <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+                        Fasilitas pipa pemuatan langsung ke dermaga di Pelabuhan Tanjung Perak (Surabaya) dan Panjang
+                        (Lampung) untuk kontrak ekspor Asia Timur.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FORMULIR RFQ INTERAKTIF ==================== -->
+    <section id="rfq" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-cane-900 rounded-3xl overflow-hidden shadow-2xl grid lg:grid-cols-12">
+                <!-- Kolom Info Kiri -->
+                <div
+                    class="lg:col-span-5 bg-gradient-to-br from-cane-800 to-cane-950 p-8 sm:p-12 text-white flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-cane-700">
+                    <div class="space-y-6">
+                        <span
+                            class="inline-block px-3.5 py-1 rounded-full bg-caramel-500/20 text-caramel-400 text-xs font-bold tracking-wider uppercase">
+                            Request For Quotation (RFQ)
+                        </span>
+                        <h2 class="font-display text-3xl font-extrabold leading-tight">
+                            Dapatkan Penawaran Harga Terbaik Hari Ini
+                        </h2>
+                        <p class="text-stone-300 text-sm leading-relaxed">
+                            Tim komersial kami akan menyiapkan proposal harga resmi (FOB / Franco Pabrik) lengkap dengan
+                            jadwal pengiriman dan dokumen CoA dalam waktu maksimal 1x24 jam kerja.
+                        </p>
+
+                        <div class="space-y-4 pt-4">
+                            <div class="flex items-center gap-3.5 text-sm">
+                                <div
+                                    class="w-9 h-9 rounded-xl bg-cane-700/80 text-caramel-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-file-contract"></i>
+                                </div>
+                                <span>Kontrak Spot maupun Kontrak Jangka Panjang</span>
+                            </div>
+                            <div class="flex items-center gap-3.5 text-sm">
+                                <div
+                                    class="w-9 h-9 rounded-xl bg-cane-700/80 text-caramel-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-flask-vial"></i>
+                                </div>
+                                <span>Gratis Pengiriman Sampel Lab (1 Liter)</span>
+                            </div>
+                            <div class="flex items-center gap-3.5 text-sm">
+                                <div
+                                    class="w-9 h-9 rounded-xl bg-cane-700/80 text-caramel-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-scale-balanced"></i>
+                                </div>
+                                <span>Jaminan Timbangan Jembatan Tera Resmi</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-10 mt-10 border-t border-cane-700/80">
+                        <p class="text-xs text-stone-400">Butuh respon cepat untuk pembelian mendesak?</p>
+                        <p class="font-display font-bold text-lg text-caramel-400 mt-1">
+                            <i class="fa-solid fa-phone-volume mr-2"></i>+62 31 592 8840 (Divisi B2B)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kolom Formulir Kanan -->
+                <div class="lg:col-span-7 p-8 sm:p-12 bg-white">
+                    <form id="rfq-form" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="company-name"
+                                    class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Nama
+                                    Perusahaan / Instansi *</label>
+                                <input type="text" id="company-name" required
+                                    placeholder="Contoh: PT Agro Pakan Sejahtera"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-caramel-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="pic-name"
+                                    class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Nama PIC
+                                    & Jabatan *</label>
+                                <input type="text" id="pic-name" required
+                                    placeholder="Contoh: Budi Santoso (Purchasing)"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-caramel-500 focus:border-transparent">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="pic-contact"
+                                    class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Email
+                                    Perusahaan / WhatsApp *</label>
+                                <input type="text" id="pic-contact" required
+                                    placeholder="purchasing@perusahaan.co.id / 0812..."
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-caramel-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="industry-type"
+                                    class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Jenis
+                                    Industri *</label>
+                                <select id="industry-type" required
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-caramel-500">
+                                    <option value="">-- Pilih Sektor Industri --</option>
+                                    <option value="Pakan Ternak (Feedmill)">Pakan Ternak (Feedmill)</option>
+                                    <option value="Bioetanol & Energi Terbarukan">Bioetanol & Energi Terbarukan</option>
+                                    <option value="Fermentasi / MSG / Asam Sitrat">Fermentasi / MSG / Asam Sitrat
+                                    </option>
+                                    <option value="Pupuk Organik & Pertanian">Pupuk Organik & Pertanian</option>
+                                    <option value="Trading / Ekspor">Trading / Ekspor</option>
+                                    <option value="Lainnya">Industri Lainnya</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-3 gap-5">
+                            <div>
+                                <label for="rfq-grade"
+                                    class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Grade
+                                    Molase *</label>
+                                <select id="rfq-grade" required
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-caramel-500">
+                                    <option value="Cane Molasses Grade A">Cane Molasses Grade A</option>
+                                    <option value="Feed Grade Molasses">Feed Grade Molasses</option>
+                                    <option value="Industrial Grade Molasses">Industrial Grade Molasses</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rfq-volume"
+                                    class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Estimasi
+                                    Volume (Ton) *</label>
+                                <input type="number" id="rfq-volume" min="1" required placeholder="Contoh: 50"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-caramel-500">
+                            </div>
+                            <div>
+                                <label for="rfq-packaging"
+                                    class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Moda
+                                    Kemasan</label>
+                                <select id="rfq-packaging"
+                                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-caramel-500">
+                                    <option value="Truk Tangki Curah">Truk Tangki Curah</option>
+                                    <option value="Flexibag 20ft">Flexibag 20ft</option>
+                                    <option value="Drum / IBC Tank">Drum / IBC Tank</option>
+                                    <option value="Kapal Curah (Vessel)">Kapal Curah (Vessel)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="rfq-location"
+                                class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Lokasi
+                                Tujuan Pengiriman (Kota / Pelabuhan) *</label>
+                            <input type="text" id="rfq-location" required
+                                placeholder="Contoh: Kawasan Industri Cikarang, Bekasi / Pelabuhan Belawan"
+                                class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-caramel-500">
+                        </div>
+
+                        <div>
+                            <label for="rfq-notes"
+                                class="block text-xs font-bold text-cane-900 uppercase tracking-wider mb-2">Catatan
+                                Tambahan (Opsional)</label>
+                            <textarea id="rfq-notes" rows="2"
+                                placeholder="Sebutkan jadwal pengiriman yang diharapkan atau permintaan sampel lab..."
+                                class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-caramel-500"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-caramel-600 to-caramel-500 hover:from-caramel-700 hover:to-caramel-600 text-white font-bold text-base shadow-lg shadow-caramel-500/25 transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Kirim Permintaan Penawaran (RFQ)</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MODAL NOTIFIKASI KONFIRMASI INSTAN ==================== -->
+    <div id="rfq-modal"
+        class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-cane-950/75 backdrop-blur-sm">
+        <div
+            class="bg-white rounded-3xl max-w-lg w-full p-7 sm:p-8 shadow-2xl border border-stone-200 transform transition-all">
+            <div
+                class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-3xl mx-auto mb-5">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-center text-cane-900">
+                Permintaan Penawaran Diterima!
+            </h3>
+            <p class="text-sm text-stone-600 text-center mt-2">
+                Terima kasih, tim Sales & Komersial <strong>PT Nusantara Molase Utama</strong> telah mencatat detail
+                kebutuhan Anda dengan nomor tiket:
+            </p>
+
+            <div class="my-5 bg-stone-50 border border-stone-200 rounded-2xl p-4 space-y-2 text-sm">
+                <div class="flex justify-between">
+                    <span class="text-stone-500">Nomor Referensi RFQ:</span>
+                    <span id="modal-ref" class="font-mono font-bold text-caramel-700">RFQ-NMU-2026</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-stone-500">Perusahaan:</span>
+                    <span id="modal-company" class="font-semibold text-cane-900">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-stone-500">Produk & Volume:</span>
+                    <span id="modal-product" class="font-semibold text-cane-900">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-stone-500">Tujuan Pengiriman:</span>
+                    <span id="modal-destination" class="font-semibold text-cane-900 text-right max-w-[60%]">-</span>
+                </div>
+            </div>
+
+            <p class="text-xs text-stone-500 text-center mb-6">
+                Dokumen penawaran resmi beserta <em>Certificate of Analysis</em> (CoA) akan dikirimkan ke kontak Anda
+                dalam waktu 1x24 jam kerja.
+            </p>
+
+            <button type="button" id="close-modal-btn"
+                class="w-full py-3.5 rounded-xl bg-cane-800 hover:bg-cane-900 text-white font-semibold text-sm transition-colors">
+                Tutup & Kembali ke Halaman
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER LENGKAP ==================== -->
+    <footer id="kontak" class="bg-cane-950 text-stone-300 pt-16 pb-10 border-t border-cane-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-cane-800/80">
+                <!-- Profil Singkat -->
+                <div class="lg:col-span-4 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-cane-800 border border-cane-700 flex items-center justify-center text-caramel-400">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-lg text-white block leading-none">NUSANTARA
+                                MOLASE</span>
+                            <span
+                                class="text-[11px] font-semibold tracking-wider text-caramel-400 uppercase mt-1 block">PT
+                                Nusantara Molase Utama</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-stone-400 leading-relaxed">
+                        Produsen, pengelola terminal tangki timbun, dan pemasok tetes tebu (cane molasses) terpercaya
+                        untuk kebutuhan industri domestik dan ekspor sejak 2012.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <span class="px-3 py-1 rounded-lg bg-cane-900 border border-cane-800 text-xs text-stone-300">ISO
+                            9001:2015</span>
+                        <span
+                            class="px-3 py-1 rounded-lg bg-cane-900 border border-cane-800 text-xs text-stone-300">HACCP</span>
+                        <span
+                            class="px-3 py-1 rounded-lg bg-cane-900 border border-cane-800 text-xs text-stone-300">HALAL
+                            MUI</span>
+                    </div>
+                </div>
+
+                <!-- Kantor Pusat -->
+                <div class="lg:col-span-4 space-y-3 text-sm">
+                    <h4 class="font-display font-bold text-white uppercase tracking-wider text-xs">Kantor Pusat &
+                        Komersial</h4>
+                    <p class="flex items-start gap-3 text-stone-400">
+                        <i class="fa-solid fa-building text-caramel-400 mt-1"></i>
+                        <span>Menara Palma Lt. 14, Jl. H.R. Rasuna Said Blok X2 Kav. 6, Kuningan, Jakarta Selatan
+                            12950</span>
+                    </p>
+                    <p class="flex items-center gap-3 text-stone-400">
+                        <i class="fa-solid fa-phone text-caramel-400"></i>
+                        <span>(021) 5795-4410 / +62 811-8890-4520</span>
+                    </p>
+                    <p class="flex items-center gap-3 text-stone-400">
+                        <i class="fa-solid fa-envelope text-caramel-400"></i>
+                        <span>sales@nusantaramolase.co.id</span>
+                    </p>
+                </div>
+
+                <!-- Terminal Tangki & Pabrik -->
+                <div class="lg:col-span-4 space-y-3 text-sm">
+                    <h4 class="font-display font-bold text-white uppercase tracking-wider text-xs">Terminal Tangki &
+                        Operasional</h4>
+                    <p class="flex items-start gap-3 text-stone-400">
+                        <i class="fa-solid fa-industry text-caramel-400 mt-1"></i>
+                        <span><strong>Terminal Jawa:</strong> Kawasan Pelabuhan Tanjung Perak, Jl. Nilam Barat No. 42,
+                            Surabaya, Jawa Timur</span>
+                    </p>
+                    <p class="flex items-start gap-3 text-stone-400">
+                        <i class="fa-solid fa-industry text-caramel-400 mt-1"></i>
+                        <span><strong>Terminal Sumatera:</strong> Jl. Soekarno-Hatta Km. 12, Panjang, Bandar
+                            Lampung</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-stone-500">
+                <p>&copy; 2026 PT Nusantara Molase Utama. Hak Cipta Dilindungi Undang-Undang.</p>
+                <div class="flex gap-6">
+                    <a href="#beranda" class="hover:text-caramel-400 transition-colors">Beranda</a>
+                    <a href="#produk" class="hover:text-caramel-400 transition-colors">Spesifikasi Teknis</a>
+                    <a href="#rfq" class="hover:text-caramel-400 transition-colors">Minta Penawaran</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Toggle Mobile Navigation Menu
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-xmark');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                }
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                });
+            });
+
+            // 2. Kalkulator Estimasi Tonase & Armada
+            const calcGrade = document.getElementById('calc-grade');
+            const calcTonnage = document.getElementById('calc-tonnage');
+            const resLiters = document.getElementById('res-liters');
+            const resSugar = document.getElementById('res-sugar');
+            const resFleet = document.getElementById('res-fleet');
+            const resEstPrice = document.getElementById('res-est-price');
+
+            function updateCalculator() {
+                let tons = parseFloat(calcTonnage.value);
+                if (isNaN(tons) || tons < 1) tons = 1;
+
+                const selectedOption = calcGrade.options[calcGrade.selectedIndex];
+                const tsaiRatio = parseFloat(selectedOption.getAttribute('data-tsai'));
+                const unitPrice = parseFloat(selectedOption.getAttribute('data-price'));
+
+                // Berat jenis molase ~ 1.40 kg/L => 1 Ton (1000 kg) = ~714.28 Liter
+                const liters = Math.round((tons * 1000) / 1.40);
+                const pureSugarTons = (tons * tsaiRatio).toFixed(2);
+                const totalPrice = tons * unitPrice;
+
+                // Rekomendasi Armada
+                let fleetText = '';
+                if (tons <= 5) {
+                    fleetText = `${Math.ceil(tons / 1.4)}x IBC Tank (1,4T)`;
+                } else if (tons <= 16) {
+                    fleetText = `1x Truk Tangki Engkel/Fuso (16T)`;
+                } else if (tons <= 32) {
+                    fleetText = `1x Truk Tangki Tronton (30T)`;
+                } else if (tons < 2000) {
+                    const trucks = Math.ceil(tons / 30);
+                    const flexibags = Math.ceil(tons / 24);
+                    fleetText = `${trucks}x Truk Tangki / ${flexibags}x Flexibag`;
+                } else {
+                    fleetText = `1x Kapal Curah (Bulk Vessel)`;
+                }
+
+                resLiters.textContent = liters.toLocaleString('id-ID') + ' Liter';
+                resSugar.textContent = pureSugarTons.replace('.', ',') + ' Ton';
+                resFleet.textContent = fleetText;
+                resEstPrice.textContent = 'Rp ' + totalPrice.toLocaleString('id-ID');
+            }
+
+            calcGrade.addEventListener('change', updateCalculator);
+            calcTonnage.addEventListener('input', updateCalculator);
+            updateCalculator();
+
+            // 3. Penanganan Submit Formulir RFQ & Modal Konfirmasi
+            const rfqForm = document.getElementById('rfq-form');
+            const rfqModal = document.getElementById('rfq-modal');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            rfqForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const company = document.getElementById('company-name').value.trim();
+                const grade = document.getElementById('rfq-grade').value;
+                const volume = document.getElementById('rfq-volume').value;
+                const packaging = document.getElementById('rfq-packaging').value;
+                const location = document.getElementById('rfq-location').value.trim();
+
+                // Generate Nomor Tiket RFQ Unik
+                const randomCode = Math.floor(1000 + Math.random() * 9000);
+                document.getElementById('modal-ref').textContent = `RFQ-NMU-${randomCode}`;
+                document.getElementById('modal-company').textContent = company;
+                document.getElementById('modal-product').textContent = `${grade} (${volume} Ton - ${packaging})`;
+                document.getElementById('modal-destination').textContent = location;
+
+                // Tampilkan Modal
+                rfqModal.classList.remove('hidden');
+                rfqModal.classList.add('flex');
+
+                // Reset form setelah submit
+                rfqForm.reset();
+            });
+
+            closeModalBtn.addEventListener('click', () => {
+                rfqModal.classList.add('hidden');
+                rfqModal.classList.remove('flex');
+            });
+
+            // Tutup modal saat klik area luar
+            rfqModal.addEventListener('click', (e) => {
+                if (e.target === rfqModal) {
+                    rfqModal.classList.add('hidden');
+                    rfqModal.classList.remove('flex');
+                }
+            });
+        });
+
+        // Helper: Pilih Grade langsung dari Kartu Produk ke Form RFQ
+        function selectGradeForRFQ(gradeName) {
+            const rfqGradeSelect = document.getElementById('rfq-grade');
+            rfqGradeSelect.value = gradeName;
+            document.getElementById('rfq').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('company-name').focus();
+            }, 600);
+        }
+
+        // Helper: Transfer data Kalkulator ke Form RFQ
+        function applyCalcToRFQ() {
+            const calcGradeSelect = document.getElementById('calc-grade');
+            const calcTonnageInput = document.getElementById('calc-tonnage');
+            const rfqGradeSelect = document.getElementById('rfq-grade');
+            const rfqVolumeInput = document.getElementById('rfq-volume');
+
+            const mapGrade = {
+                'grade-a': 'Cane Molasses Grade A',
+                'feed': 'Feed Grade Molasses',
+                'industrial': 'Industrial Grade Molasses'
+            };
+
+            rfqGradeSelect.value = mapGrade[calcGradeSelect.value];
+            rfqVolumeInput.value = calcTonnageInput.value || 30;
+
+            document.getElementById('rfq').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('company-name').focus();
+            }, 600);
+        }
+    </script>
+</body>
+
+</html>
